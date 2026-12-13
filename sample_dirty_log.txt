@@ -1,0 +1,11 @@
+2026-12-13T10:42:18Z ERROR api-gateway: request failed for customer jane.doe@example.com
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjdXN0b21lci0xMjMiLCJlbWFpbCI6ImphbmUuZG9lQGV4YW1wbGUuY29tIn0.dGhpcy1pcy1hLWZha2Utc2lnbmF0dXJlLXN0cmluZw
+  password="SuperSecret123!"
+  customer_phone=+1-415-555-0136
+  aws_access_key_id=AKIAIOSFODNN7EXAMPLE
+  remote_addr=203.0.113.42
+
+Traceback (most recent call last):
+  File "/srv/api/handlers/orders.py", line 84, in create_order
+    response.raise_for_status()
+requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: https://api.example.test/v1/orders
